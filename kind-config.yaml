@@ -7,7 +7,7 @@ nodes:
     labels:
       mongo-data: "true"
     extraMounts:
-      - hostPath: /workspaces/
-        containerPath: /mnt/mongo-data/potential_meme/devops-exam-2026/data
+      - hostPath: /workspaces/potential_meme/devops-exam-2026/data
+        containerPath: /mnt/mongo-data
   # A second worker for other workloads (e.g. the Express Web App).
   - role: worker
